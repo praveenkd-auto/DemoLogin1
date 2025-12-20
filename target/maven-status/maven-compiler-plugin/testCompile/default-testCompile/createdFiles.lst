@@ -1,0 +1,7 @@
+com\qa\pages\LoginPage.class
+com\qa\listeners\Logs.class
+com\qa\pages\Alert.class
+com\qa\pages\DatePicker.class
+com\qa\pages\Window.class
+com\qa\base\TestBase1.class
+com\qa\test\TestLogin.class

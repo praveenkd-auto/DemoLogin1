@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-19T07:48:11 IST" name="Suite" finished-at="2025-12-19T07:48:38 IST" duration-ms="26821">
+    <groups>
+    </groups>
+    <test started-at="2025-12-19T07:48:11 IST" name="Test" finished-at="2025-12-19T07:48:38 IST" duration-ms="26821">
+      <class name="com.qa.test.TestLogin">
+        <test-method is-config="true" signature="IntialiseDriver()[pri:0, instance:com.qa.test.TestLogin@7e07db1f]" started-at="2025-12-19T07:48:11 IST" name="IntialiseDriver" finished-at="2025-12-19T07:48:32 IST" duration-ms="20904" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- IntialiseDriver -->
+        <test-method signature="verifyLogin()[pri:0, instance:com.qa.test.TestLogin@7e07db1f]" started-at="2025-12-19T07:48:32 IST" name="verifyLogin" finished-at="2025-12-19T07:48:36 IST" duration-ms="3137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="exit()[pri:0, instance:com.qa.test.TestLogin@7e07db1f]" started-at="2025-12-19T07:48:36 IST" name="exit" finished-at="2025-12-19T07:48:38 IST" duration-ms="2568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- exit -->
+      </class> <!-- com.qa.test.TestLogin -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
