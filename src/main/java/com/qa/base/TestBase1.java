@@ -20,7 +20,8 @@ public class TestBase1 {
 	public WebDriver driver;
 	protected Properties prop;
 	
-	@BeforeMethod	
+	@BeforeMethod
+	
 	public void IntialiseDriver() throws IOException
 	{
 		prop=new Properties();
