@@ -10,7 +10,7 @@
         <methods>
           <include name="IntialiseDriver"/>
           <include name="exit"/>
-          <include name="verifyLogin"/>
+          <include name="verifyfail"/>
         </methods>
       </class> <!-- com.qa.test.TestLogin -->
     </classes>
