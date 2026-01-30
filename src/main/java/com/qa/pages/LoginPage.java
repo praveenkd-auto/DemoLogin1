@@ -2,6 +2,8 @@ package com.qa.pages;
 
 import org.openqa.selenium.By;
 
+
+
 import org.openqa.selenium.WebDriver;
 
 
@@ -48,8 +50,7 @@ public class LoginPage {
 		}
 		public String verifyWelcomeText()
 		{
-			//String WelcomeText="Login in Book Store";
-			return driver.findElement(WelcomePage).getText();
+			return driver.findElement(WelcomePage).getText(); 
 			
 		}
 		
